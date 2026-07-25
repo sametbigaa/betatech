@@ -1399,10 +1399,33 @@ height:80px;
 }
 
 nav{
+    display: block; /* <-- EKLENDİ: Tablet medya sorgusundaki display: none'ı ezer */
+    position: fixed;
+        top: 80px;
+        left: -100%;
+        width: 100%;
+        background: white;
+        padding: 30px;
+        transition: .35s;
+        box-shadow: 0 15px 40px rgba(0,0,0,.12);
+        z-index: 998; /* <-- EKLENDİ: Menünün diğer içeriklerin üstünde kalmasını sağlar */
 
-display:none;
+    }
 
+nav.active{
+        left: 0;
+    }
+
+nav ul{
+        flex-direction: column;
+        gap: 25px;
 }
+
+nav a{
+        color: #0F172A;
+        font-size: 18px;
+    }
+
 
 .mobile-btn{
 
